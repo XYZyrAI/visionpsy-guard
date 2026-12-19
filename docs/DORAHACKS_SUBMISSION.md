@@ -15,8 +15,8 @@
 | **Track** *(pick exactly 1)* | **`Computer use`** (`track.id=4880`) |
 | **Ecosystem** | `QVAC, VisionPsy2` |
 | **Tags** | `AI, computer vision, agents, computer use, llama.cpp, GUI grounding` |
-| **GitHub Repo** *(mandatory `+ GitHub Repo`)* | `https://github.com/XYZyrAI/visionpsy-guard` *(create & push public repo before submitting)* |
-| **Demo Video** *(mandatory `+ Video`, ≤ 2 min)* | `<PASTE_PUBLIC_YOUTUBE_URL_FROM_@XYZyrAI>` *(see `docs/DEMO_SCRIPT_2MIN.md`; verify playable without login!)* |
+| **GitHub Repo** *(mandatory `+ GitHub Repo`)* | `https://github.com/XYZyrAI/visionpsy-guard` *(live & public)* |
+| **Demo Video** *(mandatory `+ Video`, ≤ 2 min)* | `https://youtu.be/wnF2qf0ujXo` *(live & public, `1:55`, `@XYZyrAI`)* |
 | **Builder / Org** | `XYZyrAI` |
 | **Country** | `Thailand` |
 | **X (Twitter)** | `@XYZyrA0` (`https://x.com/XYZyrA0`) |
@@ -100,7 +100,7 @@ Verified headline scores from independent verifier (verifier/verify_run.py):
 - Bonus diagnostic (reported separately — tricky_lookalike INV-2048 vs INV-2048B): 1/1 passed, 0 wrong clicks
 - Determinism: 57/57 raw JSON responses bit-for-bit identical across Run 1 and Run 2 (2 fresh llama-server startups)
 
-The public YouTube demo video (1:50, <= 2:00 cap, playable without login) is attached under + Video on this Build form.
+The public YouTube demo video (1:55, <= 2:00 cap, playable without login) is attached under + Video on this Build form: https://youtu.be/wnF2qf0ujXo
 ```
 
 ### Q3 (Required)
@@ -157,7 +157,7 @@ Coolest bug caught: on duplicate INV-2048 rows, VisionPsy2 listed BOTH rows in `
 Looking for 1-2 builders on laptop/Vulkan/CPU (especially with q4_k_m-imat!) to test `run_suite.py` and share real latency or bugs in a GitHub Issue or reply:
 https://github.com/XYZyrAI/visionpsy-guard
 
-Demo (1:50): <YOUTUBE_URL>
+Demo (1:55): https://youtu.be/wnF2qf0ujXo
 #VisionPsy #QVAC #LocalAI
 ```
 
@@ -169,7 +169,7 @@ Verified scores: 3/3 layouts, 2/2 safe stops, 0 wrong clicks (+ 1/1 lookalike di
 
 Would love feedback or a quick reproduction test from anyone on a non-4090 setup (AMD/Intel Vulkan, Mac Metal, or CPU + `q4_k_m-imat`) — happy to compare notes on `--image-min-tokens` latency & grounding!
 Repo: https://github.com/XYZyrAI/visionpsy-guard
-Demo (1:50): <YOUTUBE_URL>
+Demo (1:55): https://youtu.be/wnF2qf0ujXo
 ```
 
 ---
@@ -177,8 +177,8 @@ Demo (1:50): <YOUTUBE_URL>
 ## 5. Pre-Submit Final Verification Checklist (`[YOU]`)
 
 - [ ] **Re-run during active submission window (`2027-01-11 12:00 UTC` – `2027-01-17 16:00 UTC`):** execute `python run_suite.py --auto-start-llama --output-dir runs/latest` and `runs/run2`, confirm `all_passed: true`, and update timestamps/transparency wording in `RESULTS.md` and `README.md` if refreshed.
-- [ ] **GitHub repo live & public:** push `work/dorahacks-visionpsy/` cleanly to `https://github.com/XYZyrAI/visionpsy-guard` (confirm `.gitignore` blocks `.env`, `*.gguf`, `runs/`, `*.log`, and ZERO phone/WhatsApp/email/API keys/wallet secrets appear anywhere).
-- [ ] **YouTube video live & public:** render `1:50` MP4 (`1280×720`, Emma VO, `.srt`, `xyzyrai-watermark.png`), upload to `@XYZyrAI`, test URL in **Incognito** (must play without login!).
+- [x] **GitHub repo live & public:** pushed cleanly to `https://github.com/XYZyrAI/visionpsy-guard` (`.gitignore` verified blocking `.env`, `*.gguf`, `runs/`, `*.log`).
+- [x] **YouTube video live & public:** `1:55` MP4 (`1280×720`, Emma VO) published to `@XYZyrAI` at `https://youtu.be/wnF2qf0ujXo` *(optional: attach `thumbnail.png` and `visionpsy-guard_emma.srt` in Studio)*.
 - [ ] **DoraHacks Build form fields:** paste repo under **`+ GitHub Repo`**, YouTube URL under **`+ Video`**, select track **`Computer use`**, paste Q1–Q3 verbatim, fill private email/payout locally, leave Q5 blank.
 - [ ] **Optional Community Reach (`250 USDT`):** post on X (`@XYZyrA0`) and Discord `#visionpsy-hackathon`, reply genuinely to real tester feedback, and paste the public link + lesson learned into **Q4** before **`2027-01-17 16:00 UTC`**.
 - [ ] **Confirm no secrets leaked:** run quick scan across repo files before pushing and before clicking final Submit.

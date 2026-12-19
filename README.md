@@ -13,6 +13,8 @@ PsyGuard Desktop operates a bundled fictional accounts-payable app (**Northwind 
 
 Built by **[XYZyrAI](https://github.com/XYZyrAI)** (`@XYZyrA0`) for the **VisionPsy Hackathon: Build Agents That See** (`id=2527`, Track 02 — *Computer use*).
 
+**Demo Video (`1:55`, Public):** [https://youtu.be/wnF2qf0ujXo](https://youtu.be/wnF2qf0ujXo) · **Results:** [`RESULTS.md`](RESULTS.md) · **Architecture:** [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
+
 ---
 
 ## Visual Showcase (`VisionPsy2-850M` Running Locally on RTX 4090)
