@@ -1,0 +1,67 @@
+# Secrets, environment files, and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*credentials*
+
+# Heavy local binaries, downloads, and model weights
+models/
+bin/
+downloads/
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar.gz
+*.7z
+
+# Python environments and caches
+venv/
+.venv/
+env/
+pip_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Node / JS artifacts
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Run scratch output
+# Large run scratch ignored; curated evidence lives in docs/assets/ and RESULTS.md
+runs/
+
+# Logs, temporary files, and backups
+*.log
+*.log.*
+*.err
+*.pid
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
